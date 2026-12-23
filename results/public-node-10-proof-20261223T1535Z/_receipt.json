@@ -1,0 +1,23 @@
+{
+  "id": "public-node-10-proof-20261223T1535Z",
+  "status": "failed",
+  "started_at": "2026-12-23T15:34:49+00:00",
+  "finished_at": "2026-12-23T15:34:49+00:00",
+  "duration_sec": 0.01,
+  "runner": "github-actions",
+  "runner_os": "posix",
+  "payload": {
+    "type": "python",
+    "keys": [
+      "code"
+    ]
+  },
+  "files": [
+    {
+      "path": "job.py",
+      "bytes": 698
+    }
+  ],
+  "stdout_tail": "\n[stderr]\n  File \"/home/runner/work/cloud-node-10/cloud-node-10/results/public-node-10-proof-20261223T1535Z/job.py\", line 5\n    open(os.path.join(out,\"PUBLIC_RUNNER_REPORT.md\"),\"w\",encoding=\"utf-8\").write(\"# 公开云端通道无限分钟实测\n                                                                                 ^\nSyntaxError: unterminated string literal (detected at line 5)\n",
+  "exit_code": 1
+}
