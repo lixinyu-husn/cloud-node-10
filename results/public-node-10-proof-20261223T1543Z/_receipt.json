@@ -1,0 +1,31 @@
+{
+  "id": "public-node-10-proof-20261223T1543Z",
+  "status": "ok",
+  "started_at": "2026-12-23T15:42:20+00:00",
+  "finished_at": "2026-12-23T15:42:20+00:00",
+  "duration_sec": 0.02,
+  "runner": "github-actions",
+  "runner_os": "posix",
+  "payload": {
+    "type": "python",
+    "keys": [
+      "code"
+    ]
+  },
+  "files": [
+    {
+      "path": "NODE_PROOF.json",
+      "bytes": 216
+    },
+    {
+      "path": "PUBLIC_RUNNER_REPORT.md",
+      "bytes": 300
+    },
+    {
+      "path": "job.py",
+      "bytes": 1007
+    }
+  ],
+  "stdout_tail": "{\"runner\": \"true\", \"repo\": \"lixinyu-husn/cloud-node-10\", \"run_id\": \"51371973440\", \"at\": \"2026-12-23T15:42:20.472245+00:00\", \"note\": \"public unlimited-minute runner, task-driven, results mirrored locally\"}\n",
+  "exit_code": 0
+}
