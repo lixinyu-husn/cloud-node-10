@@ -1,0 +1,23 @@
+{
+  "id": "omni-tranco_1m_cloud-20261223T163738Z",
+  "status": "failed",
+  "started_at": "2026-12-23T16:37:58+00:00",
+  "finished_at": "2026-12-23T16:38:02+00:00",
+  "duration_sec": 3.72,
+  "runner": "github-actions",
+  "runner_os": "posix",
+  "payload": {
+    "type": "python",
+    "keys": [
+      "code"
+    ]
+  },
+  "files": [
+    {
+      "path": "job.py",
+      "bytes": 3830
+    }
+  ],
+  "stdout_tail": "\n[stderr]\nTraceback (most recent call last):\n  File \"/home/runner/work/cloud-node-10/cloud-node-10/results/omni-tranco_1m_cloud-20261223T163738Z/job.py\", line 72, in <module>\n    \"total_domains\": sum(s[\"rows\"] for s in shards), \"at\": datetime.datetime.now(datetime.timezone.utc).isoformat()}\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/cloud-node-10/cloud-node-10/results/omni-tranco_1m_cloud-20261223T163738Z/job.py\", line 72, in <genexpr>\n    \"total_domains\": sum(s[\"rows\"] for s in shards), \"at\": datetime.datetime.now(datetime.timezone.utc).isoformat()}\n                         ~^^^^^^^^\nKeyError: 'rows'\n",
+  "exit_code": 1
+}
