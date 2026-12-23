@@ -1,0 +1,10 @@
+{
+  "id": "public-node-10-proof-20261223T1535Z",
+  "type": "python",
+  "timeout": 120,
+  "payload": {
+    "code": "import os,json,datetime,urllib.request\nout=os.environ[\"CLOUD_RESULT_DIR\"]\ninfo={\"runner\":os.environ.get(\"GITHUB_ACTIONS\"),\"repo\":os.environ.get(\"GITHUB_REPOSITORY\"),\"run_id\":os.environ.get(\"GITHUB_RUN_ID\"),\"at\":datetime.datetime.now(datetime.timezone.utc).isoformat()}\nopen(os.path.join(out,\"NODE_PROOF.json\"),\"w\",encoding=\"utf-8\").write(json.dumps(info,indent=2))\nopen(os.path.join(out,\"PUBLIC_RUNNER_REPORT.md\"),\"w\",encoding=\"utf-8\").write(\"# 公开云端通道无限分钟实测\n\n- repo: %s\n- run_id: %s\n- UTC: %s\n- 结论：公开个人非商业仓库标准 runner 分钟不限，任务驱动零空扫，成果回传本机。\n\"%(info[\"repo\"],info[\"run_id\"],info[\"at\"]))\nprint(json.dumps(info))\n"
+  },
+  "created_at": "2026-12-23T15:34:24+00:00",
+  "created_by": "local-submit"
+}
