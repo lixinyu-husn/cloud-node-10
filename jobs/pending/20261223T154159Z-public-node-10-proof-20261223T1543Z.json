@@ -1,0 +1,10 @@
+{
+  "id": "public-node-10-proof-20261223T1543Z",
+  "type": "python",
+  "timeout": 120,
+  "payload": {
+    "code": "import os, json, datetime\nout = os.environ[\"CLOUD_RESULT_DIR\"]\ninfo = {\n    \"runner\": os.environ.get(\"GITHUB_ACTIONS\"),\n    \"repo\": os.environ.get(\"GITHUB_REPOSITORY\"),\n    \"run_id\": os.environ.get(\"GITHUB_RUN_ID\"),\n    \"at\": datetime.datetime.now(datetime.timezone.utc).isoformat(),\n    \"note\": \"public unlimited-minute runner, task-driven, results mirrored locally\",\n}\nwith open(os.path.join(out, \"NODE_PROOF.json\"), \"w\", encoding=\"utf-8\") as f:\n    json.dump(info, f, indent=2, ensure_ascii=False)\nlines = [\"# Public Cloud Runner Proof\", \"\",\n         \"- repo: \" + str(info[\"repo\"]),\n         \"- run_id: \" + str(info[\"run_id\"]),\n         \"- UTC: \" + str(info[\"at\"]),\n         \"- quota: GitHub public personal non-commercial standard runner, unlimited minutes\",\n         \"- delivery: _receipt.json + artifacts pushed back and mirrored to local AI-Hub/cloud-results\"]\nwith open(os.path.join(out, \"PUBLIC_RUNNER_REPORT.md\"), \"w\", encoding=\"utf-8\") as f:\n    f.write(\"\\n\".join(lines))\nprint(json.dumps(info))\n"
+  },
+  "created_at": "2026-12-23T15:41:59+00:00",
+  "created_by": "local-submit"
+}
