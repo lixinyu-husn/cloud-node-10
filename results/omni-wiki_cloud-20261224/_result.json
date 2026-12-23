@@ -1,0 +1,136 @@
+{
+  "platform": "Wikipedia EN/ZH",
+  "en": [
+    {
+      "topic": "Wikipedia",
+      "title": "Wikipedia",
+      "extract": "Wikipedia is a free online encyclopedia written and maintained by a community of volunteer editors, known as Wikipedians, through open collaboration and the wiki software MediaWiki. Founded by Jimmy Wales and Larry Sanger in 2001, Wikipedia has been hosted since 2003 by the Wikimedia Foundation, an American nonprofit organization funded mainly by donations from readers. Wikipedia is the largest and most read reference work in history.\nInitially available only in English, Wikipedia has grown to over 300 languages and is one of the world's most visited websites as of 2026. The English Wikipedia, with over 7 million articles, remains the largest of the editions, which together comprise more than 69 million articles and attract more than 2 billion unique device visits and 15 million edits per month (about five edits per second on average)  as of November 2026. As of November 2026, over 27% of Wikipedia's traffic comes from the United States, while Japan accounts for 6%, and the United Kingdom, Germany, and Russia each represent around 5%.\nWikipedia has been praised for its internal structure and culture, enabling the democratization of knowledge, and for its extensive coverage on various topics. The encyclopedia has also been criticized for systemic bias, such as a gender bias against women and a geographical bias against the Global South. The reliability of Wikipedia was frequently criticized in the 2000s, but has received greater praise from the late 2010s onward. Censorship of Wikipedia by national governments has ranged from censoring specific pages to the entire site, sometimes due to its criticism of the government, or for content considered blasphemous. Wikipedia articles on breaking news are accessed as sources for up-to-date information by many.",
+      "pageid": 5043734
+    },
+    {
+      "topic": "Artificial intelligence",
+      "title": "Artificial intelligence",
+      "extract": "Artificial intelligence (AI) is the capability of computational systems to perform tasks typically associated with human intelligence, such as learning, reasoning, problem-solving, perception, and decision-making. It is also a field of research spanning computer science, engineering, and mathematics that develops and studies methods and software enabling machines to perceive their environment and use learning and intelligence to take actions that maximize their chances of achieving defined goals.\nProminent applications of AI include advanced web search engines, chatbots, virtual assistants, autonomous vehicles, play and analysis in strategy games (e.g., chess and Go), content generation (e.g., text, images, audio, and videos), and cybercrime.\nThe traditional goals of AI research include learning, reasoning, knowledge representation, planning, natural language processing, and perception, as well as support for robotics. To reach these goals, AI researchers use techniques including state space search and mathematical optimization, formal logic, artificial neural networks, and methods based on statistics, operations research, and economics. AI also draws upon psychology, linguistics, philosophy, neuroscience, and other fields. Some companies, such as OpenAI, Google DeepMind, and Meta, aim to create artificial general intelligence (AGI)—AI that can complete nearly any cognitive task at least as well as a human.\nArtificial intelligence was founded as an academic discipline in 1956. The field went through multiple cycles of optimism throughout its history, alternating with periods of disappointment and loss of funding known as AI winters. Funding and interest increased substantially after 2012, when graphics processing units (GPUs) started being used to accelerate neural networks, and deep learning outperformed previous AI techniques. This growth accelerated further after 2017 with transformer architecture. The 2020s AI boom was spurred on largely by advances in generative AI, which can create and modify media. In addition to AI safety and unintended consequences and harms from the use of AI, ethical concerns, AI's long-term effects, environmental effects, and potential existential risks have prompted discussions of AI regulation.",
+      "pageid": 1164
+    },
+    {
+      "topic": "China",
+      "title": "China",
+      "extract": "China, officially the People's Republic of China (PRC), is a country in East Asia. It is divided into 33 province-level divisions, including two special administrative regions. Beijing is the capital, while Shanghai is the most populous city by urban area. Its geography features the Central Plain, major rivers such as the Yangtze and Yellow River, deserts, subtropical and temperate forests, plateaus, and mountain ranges such as the Himalayas. It is the world's second-most populous country after India, with a population exceeding 1.4 billion (17% of the world's population). Covering 9.6 million square kilometers (3,700,000 sq mi), it is the third largest country by area.\nHumans first arrived in China during the Paleolithic Age. During the 2nd millennium BC, dynastic states emerged. In 221 BC, China was unified under the Qin, followed by the Han dynasty, ushering in two millennia of imperial rule across periods of unity and division. The imperial era saw the expansion of the Silk Road and the invention of gunpowder, paper, printing, and the compass. After increased Western political, economic, and philosophical influence, the empire was succeeded by the Republic of China (ROC) after the 1911 Revolution. The Warlord Era and Chinese Civil War followed, interrupted by the Second Sino-Japanese War, which ended in a Chinese victory. In 1949, the Chinese Communist Party (CCP) proclaimed the PRC and the ROC retreated to Taiwan. Both sides still claim political legitimacy. Attempts by the CCP to advance its political program faltered through famine and political turmoil. The reform and opening-up that began in 1978 moved China towards a socialist market economy, spurring economic growth.\nChina is a unitary state with the CCP as its sole ruling party. It is one of the five permanent members of the UN Security Council and a member of many multilateral organizations. China is the world's largest manufacturer and has the second-largest economy by nominal GDP. International organizations have criticized China, alleging authoritarianism and human rights abuses. Possessing a large military, space program, and nuclear stockpile, China has been described as a superpower due to its influence in geopolitics, science and technology, manufacturing, economics, and culture.\nChinese art and culture have influenced much of Asia, with a literary tradition dating back millennia to the Chinese classics. China is the birthplace of Confucianism and Daoism, which form the traditional three teachings of Chinese philosophy and folk religion alongside Buddhism. Chinese cuisine is diverse and highly regional, with rice as a staple in the south and wheat in the north. It has 60 World Heritage Sites, including the Great Wall and Grand Canal. The Han, speakers of Sinitic languages, are China's dominant ethnicity, although it is home to 55 recognized minorities, including the Hui, Mongols, Tibetans, Uyghurs, and Zhuang.",
+      "pageid": 5405
+    },
+    {
+      "topic": "Internet",
+      "title": "Internet",
+      "extract": "The internet (or Internet) is the global system of interconnected computer networks that uses the internet protocol suite (TCP/IP) to communicate between networks and devices. It is a network of networks that comprises private, public, academic, business, and government networks of local to global scope, linked by electronic, wireless, and optical networking technologies. The internet carries a vast range of information services and resources, such as the interlinked hypertext documents and applications of the World Wide Web (WWW), electronic mail, discussion groups, internet telephony, streaming media and file sharing.\nMost traditional communication media, including telephone, radio, television, paper mail, newspapers, and print publishing, have been transformed by the internet, giving rise to new media such as email, online music, digital newspapers, news aggregators, and audio and video streaming websites. The internet has enabled and accelerated new forms of personal interaction through instant messaging, internet forums, and social networking services. Online shopping has also grown to occupy a significant market across industries, enabling firms to extend brick and mortar presences to serve larger markets. Business-to-business and financial services on the internet affect supply chains across entire industries.\nThe origins of the internet date back to research that enabled the time-sharing of computer resources, the development of packet switching, and the design of computer networks for data communication. The set of communication protocols to enable internetworking on the internet arose from research and development commissioned in the 1970s by the Defense Advanced Research Projects Agency (DARPA) of the United States Department of Defense in collaboration with universities and researchers across the United States, the United Kingdom and France.\nThe internet has no single centralized governance in either technological implementation or policies for access and usage. Each constituent network sets its own policies. The overarching definitions of the two principal name spaces on the internet, the internet protocol address (IP address) space and the Domain Name System (DNS), are directed by a maintainer organization, the Internet Corporation for Assigned Names and Numbers (ICANN). The technical underpinning and standardization of the core protocols is an activity of the non-profit Internet Engineering Task Force (IETF).",
+      "pageid": 14539
+    },
+    {
+      "topic": "Bilibili",
+      "title": "Bilibili",
+      "extract": "Bilibili (stylized in all lowercase), nicknamed BSite (Chinese: B站, romanized: B zhàn), is a Chinese online video sharing platform based in Shanghai. Users can upload, view, and comment on videos, including through danmu (弹幕, \"bullet curtain\"), a system of overlaid on-screen comments. The platform originally focused on animation, comics, and games, but later expanded into documentaries, variety shows, and original programming.\nBilibili hosts videos with various themes, including anime, music, dance, science and technology, movies, drama, fashion, and video games, but it is also known for its extensive kuso-style parodies by subcultural content creators. Since the mid-2010s, Bilibili began to expand beyond its original audience, a niche market that focused on animation, comics, and games (ACG), and has become a well-known Chinese over-the-top streaming platform serving videos on demand.\nBilibili is known for its scrolling danmu commenting system. Bilibili also provides a live-streaming service where the audience can interact with streamers and games, mostly ACG-themed mobile games, such as Azur Lane and the Chinese version of Fate/Grand Order.\n\n",
+      "pageid": 34315462
+    },
+    {
+      "topic": "QQ",
+      "title": "QQ",
+      "extract": "",
+      "pageid": 5709191
+    },
+    {
+      "topic": "Douyin",
+      "title": "Douyin",
+      "extract": "Douyin (Chinese: 抖音; pinyin: Dǒuyīn; lit. 'Shaking Sound') is a Chinese social networking service, short-form online video platform, and e-commerce platform. It hosts user-submitted videos, which range in duration from 15 seconds to 1 minute, 3 minutes or more than 10 minutes. Users can also upload photos. Once they reach a certain number of fans, users can start a live broadcast and receive rewards from the audience. The platform takes a certain percentage of the rewards. Douyin mainly operates in China, with TikTok being its international counterpart.\nDouyin was launched by ByteDance in September 2016, and is positioned as a music short video community suitable for young people in China. The application began as a user-generated content short video platform for vertical music. It achieved rapid growth in users since 2017. In March 2020, Douyin launched a group buying function, which expanded its business scope: merchants in the catering, hotel and retail industries can be certified as enterprise account users and create group buying activities embedded in live broadcasts and short videos. For users, group buying means that they can buy goods and services at a lower price.\nWhile TikTok and Douyin share a similar user interface, the platforms operate separately. Douyin includes an in-video search feature that can search by people's faces for more videos of them, along with other features such as buying, booking hotels, and making geo-tagged reviews.",
+      "pageid": 56917832
+    },
+    {
+      "topic": "Open source",
+      "title": "Open source",
+      "extract": "Open source is the practice of publishing digital resources publicly alongside their source code or source files, enabling use, study, modification, and redistribution. It is historically and commonly associated with open-source software. The concept has also been applied beyond software to other digital resources made available alongside their source files or design documents, such as open-source hardware, open-source educational resources or open-source fonts. The rights to reuse this type of digital resources are guaranteed through a specific legal framework, whether with open licenses or public domain dedication. The development of open source resources can be based on open collaboration, a decentralized and peer-to-peer model of production.\nOpen source resources are a shared component across openness movements – such as open-source software, open hardware, open education or open music – with each domain having distinct types of source files and distribution formats to manage. While the sharing of source code is an established practice with software, open resources in other fields may not systematically provide their source files, restricting the ability to modify these digital resources despite the rights granted to users.\nThe term open source can also refer to publicly available sources of information, notably in intelligence field with open-source intelligence (OSINT). By analogy to such practices of public access and collaboration, the notion is also used more loosely across many domains.\n\n",
+      "pageid": 59126142
+    }
+  ],
+  "zh": [
+    {
+      "title": "人工智能",
+      "snippet": "<span class=\"searchmatch\">人工</span>神经网络等技术，也常借力统计学、运筹学和经济学的方法。此外，<span class=\"searchmatch\">人工智能</span>还借鉴心理学、语言学、哲学、神经科学等学科的方法。 有些公司，比如OpenAI、Google DeepMind和Meta，正在尝试打造<span class=\"searchmatch\">人工</span>通用<span class=\"searchmatch\">智能</span>（AGI）——通常指能跨廣泛任務與領域學習、推理和運用知識的<span class=\"searchmatch\">人工智能</span>，但目前對其精確定義及判定標準尚無普遍共識。"
+    },
+    {
+      "title": "通用人工智能的生存风险",
+      "snippet": "通用<span class=\"searchmatch\">人工智能</span>的生存风险涉及这样一种假说：通用<span class=\"searchmatch\">人工智能</span>发展至<span class=\"searchmatch\">人工</span>超级<span class=\"searchmatch\">智能</span>（ASI）的过程中，重大进展可能导致人类灭绝或其他不可逆转的全球性灾难。争论主要围绕以下问题展开：<span class=\"searchmatch\">人工智能</span>能否获得导致人类灭绝所需的能力、自我改进的速度有多快，以及使其与人类价值观保持对齐的策略是否有效。 控制（英语：AI capability"
+    },
+    {
+      "title": "深度求索",
+      "snippet": "<span class=\"searchmatch\">人工智能</span>、打响了全球<span class=\"searchmatch\">人工智能</span>领域竞赛的第一枪、引领<span class=\"searchmatch\">人工智能</span>下边缘政策新纪元。 DeepSeek开源，其生成式<span class=\"searchmatch\">人工智能</span>算法、模型和训练细节，允许其代码可被免费地使用、修改、浏览和构建使用文档。 DeepSeek基于V3模型分别为安卓和iOS系统开发<span class=\"searchmatch\">智能</span>助手。据报，该助手在美国<span class=\"searchmatch\">人工智能</span>"
+    },
+    {
+      "title": "OpenAI",
+      "snippet": "OpenAI，又译开放<span class=\"searchmatch\">人工智能</span>研究中心，是一間美国<span class=\"searchmatch\">人工智能</span>公司，於2015年由萨姆·奥尔特曼、里德·霍夫曼、傑西卡·利文斯頓、伊隆·马斯克、伊尔亚·苏茨克维、沃伊切赫·扎伦巴、彼得·泰爾等人共同投入了10億美元在旧金山成立。最初以非营利机构的形式运作，以研发安全且惠及全人类的通用<span class=\"searchmatch\">人工</span>"
+    },
+    {
+      "title": "生成式人工智慧",
+      "snippet": "生成式<span class=\"searchmatch\">人工</span>智慧（或稱生成式AI、產生式AI；英語：Generative artificial intelligence、Generative AI、GenAI、GAI）是一種<span class=\"searchmatch\">人工智能</span>系統，能夠生成文字、圖像或其他媒體以回應提示工程，比如ChatGPT。生成模型學習輸入數據的模式和結構，然後生成與訓練"
+    },
+    {
+      "title": "达里奥·阿莫代伊",
+      "snippet": "<span class=\"searchmatch\">人工智能</span>的潜在益处，正如我认为大多数人低估了其风险一样。”这篇文章描绘了一个文明愿景：<span class=\"searchmatch\">人工</span><span class=\"searchmatch\">智能</span>的风险已得到解决，强大的<span class=\"searchmatch\">人工智能</span>被应用于提升所有人的生活质量，并指出<span class=\"searchmatch\">人工智能</span>可以为生物学、神经科学、经济发展、全球和平、工作以及生命意义等领域带来巨大的进步。 在文章中，阿莫代伊还强调了“当强大的<span class=\"searchmatch\">人工智能</span>"
+    },
+    {
+      "title": "人工智能代理",
+      "snippet": "<span class=\"searchmatch\">人工智能</span>代理（AI agent），亦称复合<span class=\"searchmatch\">人工智能</span>系统或<span class=\"searchmatch\">智能</span>体<span class=\"searchmatch\">人工智能</span>（agentic AI），是生成式<span class=\"searchmatch\">人工智能</span>领域中以目标为导向、能够调用外部工具并具备一定自主决策能力的<span class=\"searchmatch\">智能</span>体系统，其运行通常受限于人类预设的目标、约束条件及工具边界。 <span class=\"searchmatch\">人工智能</span>代理具有若干关键特征，包括目标导向行为、自然语言交互"
+    },
+    {
+      "title": "人工智能史",
+      "snippet": "<span class=\"searchmatch\">人工智能</span>的历史源远流长。在古代的神話传说中，技藝高超的工匠可以制作人造人，并为其赋予<span class=\"searchmatch\">智能</span>或意识。現代意義上的AI始于古典哲学家试图将人类的思维过程描述为对符号的机械操作。20世纪40年代，基于抽象数学推理的可编程数字電腦的发明使一批科学家开始严肃地探讨构造一个电子大脑的可能性。"
+    },
+    {
+      "title": "人工智能对齐",
+      "snippet": "<span class=\"searchmatch\">人工智能</span>对齐（英語：AI alignment，或譯為<span class=\"searchmatch\">人工</span>智慧校準）是指引导<span class=\"searchmatch\">人工智能</span>系统的行为，使其符合设计者的利益和预期目标。一个已对齐的<span class=\"searchmatch\">人工智能</span>的行为会向着预期方向发展；而未对齐的<span class=\"searchmatch\">人工智能</span>的行为虽然也具备特定目标，但此目标并非设计者所预期。 <span class=\"searchmatch\">人工智能</span>系统的对齐十分难以实现，一个未对齐的系统可能会在"
+    },
+    {
+      "title": "人工智能监管",
+      "snippet": "2026）。 <span class=\"searchmatch\">人工智能</span>监管是指公共部门为促进和规范<span class=\"searchmatch\">人工</span><span class=\"searchmatch\">智能</span>而制定的政策与法律。公共行政和政策考量通常集中在技术和经济影响、可信赖和以人为中心的<span class=\"searchmatch\">人工智能</span>系统、对<span class=\"searchmatch\">人工</span>超级<span class=\"searchmatch\">智能</span>的监管、机器学习算法的风险和偏见、模型输出的可解释性、以及开源<span class=\"searchmatch\">人工智能</span>与不受约束的<span class=\"searchmatch\">人工智能</span>使用之间的张力。 关于<span class=\"searchmatch\">人工智能</span>"
+    },
+    {
+      "title": "中国人工智能产业",
+      "snippet": "<span class=\"searchmatch\">人工智能</span>学术刊物。 1986年起，<span class=\"searchmatch\">智能</span>计算机系统、<span class=\"searchmatch\">智能</span>机器人和<span class=\"searchmatch\">智能</span>信息处理等项目列入国家863计划。1987年，中国首部具有自主知识产权的<span class=\"searchmatch\">人工智能</span>专著《<span class=\"searchmatch\">人工智能</span>及其应用》由清华大学出版社出版，此后中国先后推出多部不同领域的<span class=\"searchmatch\">人工智能</span>专著。1993年开始，<span class=\"searchmatch\">智能</span>自动化和<span class=\"searchmatch\">智能</span>化被纳入中国国家科技攀登计划。"
+    },
+    {
+      "title": "人工智能应用",
+      "snippet": "<span class=\"searchmatch\">人工智能</span>應用是指利用模擬人類<span class=\"searchmatch\">智能</span>的計算技術，執行通常需要人類思考的任務。與傳統電腦不同，<span class=\"searchmatch\">人工智能</span>能通過學習適應不同場景，並作出<span class=\"searchmatch\">智能</span>反應。 <span class=\"searchmatch\">人工智能</span>已廣泛應用於工業、科學研究等領域，例如通過優化生產線提升工業效率、加速蛋白質結構分析推進科學發現、以及在自動駕駛中處理複雜路況。 <span class=\"searchmatch\">人工智能</span>"
+    },
+    {
+      "title": "通用人工智慧",
+      "snippet": "通用<span class=\"searchmatch\">人工智能</span>（artificial general intelligence，AGI）是一种假想的<span class=\"searchmatch\">智能</span>体。一般认为，它能够学习并执行人或其他动物所能完成的任何智力任务；另一种定义则是，通用<span class=\"searchmatch\">人工智能</span>是在大多数具有经济价值的任务上超越人类能力的自主系统。创造通用<span class=\"searchmatch\">人工智能</span>是一些<span class=\"searchmatch\">人工智能</span>"
+    },
+    {
+      "title": "人工智慧幻覺",
+      "snippet": "在<span class=\"searchmatch\">人工智能</span>领域中，幻觉（英語：hallucination，或称<span class=\"searchmatch\">人工</span>智慧幻覺、<span class=\"searchmatch\">人工</span>幻觉）是由<span class=\"searchmatch\">人工智能</span>生成的一种回应，它含有貌似事实的虚假或误导性资讯。 该术语源自幻觉的心理学概念，因为它们具有相似的特征。然而实际上更相似的概念是“虚谈症（confabulation）”，但“幻觉（hallucinati"
+    },
+    {
+      "title": "人工智能安全",
+      "snippet": "<span class=\"searchmatch\">人工智能</span>系统之间的合作。目前，大多数<span class=\"searchmatch\">人工智能</span>研究聚焦于设计在独立环境中执行任务的单个<span class=\"searchmatch\">智能</span>体 ，但学者指出，随着<span class=\"searchmatch\">人工智能</span>系统自主性的增强，研究和塑造它们之间的交互方式，可能与设计单个<span class=\"searchmatch\">智能</span>体本身同等重要 。 <span class=\"searchmatch\">人工智能</span>治理是指为<span class=\"searchmatch\">人工智能</span>"
+    },
+    {
+      "title": "智谱",
+      "snippet": "50港元/股，较发行价上涨13.17%，总市值突破570亿港元。智谱被称为「全球大模型第一股」，是全球首家以通用<span class=\"searchmatch\">人工智能</span>（AGI）基座模型为核心业务的上市公司。 擁有跨裝置操作能力的手機<span class=\"searchmatch\">智能</span>體應用程式，和OpenClaw相似。 公司专攻认知<span class=\"searchmatch\">智能</span>大模型，自2020年开始投入研发GLM预训练、開源架构。 2023年8月31日，智谱推出AI助手「智谱清言」。"
+    },
+    {
+      "title": "人工智能伦理学",
+      "snippet": "ethics）（如何让机器按伦理行事）、致命自主武器系统、军备竞赛动态、<span class=\"searchmatch\">人工智能</span>安全与对齐、技术性失业、<span class=\"searchmatch\">人工智能</span>助力的虚假信息、如何对待具有道德地位（英语：Moral patienthood）的某些<span class=\"searchmatch\">人工智能</span>系统（<span class=\"searchmatch\">人工智能</span>福利与权利）、<span class=\"searchmatch\">人工</span>超级<span class=\"searchmatch\">智能</span>以及生存风险。 某些应用领域也可能具有尤为重要的伦理影响，例如医疗保健、教育、刑事司法或军事领域。"
+    },
+    {
+      "title": "人工智能泡沫",
+      "snippet": "<span class=\"searchmatch\">人工智能</span>泡沫（英語：AI bubble）是指自2025年以来在<span class=\"searchmatch\">人工智能</span>投资热潮中形成的理论性股市泡沫（英语：Stock market bubble）。有关泡沫的推测主要源于市场对领先AI科技公司之间往返交易行为的担忧——这些公司通过相互投资人为抬高股票估值。甚至許多公司又是經歷過千禧年的泡沫存活下"
+    },
+    {
+      "title": "人工智能术语表",
+      "snippet": "<span class=\"searchmatch\">人工智能</span>泡沫 <span class=\"searchmatch\">人工智能</span>内容检测 <span class=\"searchmatch\">人工智能</span>的进展 <span class=\"searchmatch\">人工智能</span>伦理 <span class=\"searchmatch\">人工智能</span>法案——歐盟法律 <span class=\"searchmatch\">人工智能</span>促进协会 AI垃圾——由生成式<span class=\"searchmatch\">人工智能</span>大量制作，被认为缺乏创作投入、质量欠佳或缺乏深刻内涵的内容 <span class=\"searchmatch\">人工</span>智慧叛變——<span class=\"searchmatch\">人工智能</span>成为地球上主导<span class=\"searchmatch\">智能</span>形态的假设情景 算法——一系列的計算過程"
+    },
+    {
+      "title": "人工智能效应",
+      "snippet": "当人们对<span class=\"searchmatch\">人工智能</span>程序的运行不以为然，说它不是“真正的”<span class=\"searchmatch\">智能</span>时，就会出现<span class=\"searchmatch\">人工智能</span>效应。 作家帕梅拉·麦考达克写道：“这已成为<span class=\"searchmatch\">人工智能</span>史的一部分，每当有人想出怎样让计算机做到某事——下一手好棋、解决简单但相对非正式的问题——都会引来一众批评:“那不是思考”。” 研究员罗德尼·布鲁克斯抱怨：“每次我们弄"
+    }
+  ],
+  "at": "2026-12-23T16:26:14.275386+00:00"
+}

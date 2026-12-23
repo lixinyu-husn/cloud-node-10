@@ -1,0 +1,27 @@
+{
+  "id": "omni-wiki_cloud-20261224",
+  "status": "ok",
+  "started_at": "2026-12-23T16:26:13+00:00",
+  "finished_at": "2026-12-23T16:26:14+00:00",
+  "duration_sec": 0.78,
+  "runner": "github-actions",
+  "runner_os": "posix",
+  "payload": {
+    "type": "python",
+    "keys": [
+      "code"
+    ]
+  },
+  "files": [
+    {
+      "path": "_result.json",
+      "bytes": 27897
+    },
+    {
+      "path": "job.py",
+      "bytes": 1979
+    }
+  ],
+  "stdout_tail": "wiki rows 8 20\n",
+  "exit_code": 0
+}
