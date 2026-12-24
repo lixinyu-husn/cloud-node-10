@@ -1,0 +1,11 @@
+{
+  "type": "python",
+  "id": "eff-20261224T164101-2",
+  "payload": {
+    "code": "import json,datetime\nrows=[{'i':i,'sq':i*i} for i in range(20000)]\nout={'n':len(rows),'sum':sum(r['sq'] for r in rows),'at':datetime.datetime.utcnow().isoformat()}\nopen('RESULT.json','w').write(json.dumps(out))\nprint(json.dumps(out))\n"
+  },
+  "timeout": 120,
+  "expect_receipt": true,
+  "created_at": "2026-12-24T08:41:04+00:00",
+  "created_by": "local-submit"
+}
