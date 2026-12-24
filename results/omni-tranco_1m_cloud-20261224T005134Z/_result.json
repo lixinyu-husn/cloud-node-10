@@ -1,0 +1,69 @@
+{
+  "source": "Tranco Top-1M",
+  "source_url": "https://raw.githubusercontent.com/1xyz/tranco/main/data/full/top-1m.csv",
+  "shards": [
+    {
+      "shard": "tranco_full_00.csv.gz",
+      "raw": 1943225,
+      "gz": 894395,
+      "rows": 100000
+    },
+    {
+      "shard": "tranco_full_01.csv.gz",
+      "raw": 2122053,
+      "gz": 943455,
+      "rows": 100000
+    },
+    {
+      "shard": "tranco_full_02.csv.gz",
+      "raw": 2148320,
+      "gz": 962625,
+      "rows": 100000
+    },
+    {
+      "shard": "tranco_full_03.csv.gz",
+      "raw": 2208346,
+      "gz": 978692,
+      "rows": 100000
+    },
+    {
+      "shard": "tranco_full_04.csv.gz",
+      "raw": 2187464,
+      "gz": 976173,
+      "rows": 100000
+    },
+    {
+      "shard": "tranco_full_05.csv.gz",
+      "raw": 2203715,
+      "gz": 984295,
+      "rows": 100000
+    },
+    {
+      "shard": "tranco_full_06.csv.gz",
+      "raw": 2207872,
+      "gz": 994278,
+      "rows": 100000
+    },
+    {
+      "shard": "tranco_full_07.csv.gz",
+      "raw": 2197154,
+      "gz": 938953,
+      "rows": 100000
+    },
+    {
+      "shard": "tranco_full_08.csv.gz",
+      "raw": 2220604,
+      "gz": 950505,
+      "rows": 100000
+    },
+    {
+      "shard": "tranco_full_09.csv.gz",
+      "raw": 2229619,
+      "gz": 996322,
+      "rows": 100000
+    }
+  ],
+  "errors": [],
+  "total_domains": 1000000,
+  "at": "2026-12-24T00:52:27.062126+00:00"
+}

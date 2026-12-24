@@ -1,0 +1,67 @@
+{
+  "id": "omni-tranco_1m_cloud-20261224T005134Z",
+  "status": "ok",
+  "started_at": "2026-12-24T00:52:25+00:00",
+  "finished_at": "2026-12-24T00:52:27+00:00",
+  "duration_sec": 1.8,
+  "runner": "github-actions",
+  "runner_os": "posix",
+  "payload": {
+    "type": "python",
+    "keys": [
+      "code"
+    ]
+  },
+  "files": [
+    {
+      "path": "_result.json",
+      "bytes": 1388
+    },
+    {
+      "path": "job.py",
+      "bytes": 2506
+    },
+    {
+      "path": "shards/tranco_full_00.csv.gz",
+      "bytes": 894395
+    },
+    {
+      "path": "shards/tranco_full_01.csv.gz",
+      "bytes": 943455
+    },
+    {
+      "path": "shards/tranco_full_02.csv.gz",
+      "bytes": 962625
+    },
+    {
+      "path": "shards/tranco_full_03.csv.gz",
+      "bytes": 978692
+    },
+    {
+      "path": "shards/tranco_full_04.csv.gz",
+      "bytes": 976173
+    },
+    {
+      "path": "shards/tranco_full_05.csv.gz",
+      "bytes": 984295
+    },
+    {
+      "path": "shards/tranco_full_06.csv.gz",
+      "bytes": 994278
+    },
+    {
+      "path": "shards/tranco_full_07.csv.gz",
+      "bytes": 938953
+    },
+    {
+      "path": "shards/tranco_full_08.csv.gz",
+      "bytes": 950505
+    },
+    {
+      "path": "shards/tranco_full_09.csv.gz",
+      "bytes": 996322
+    }
+  ],
+  "stdout_tail": "downloaded https://raw.githubusercontent.com/1xyz/tranco/main/data/full/top-1m.csv 22668372\ntranco 1000000 shards 10 errors 0\n",
+  "exit_code": 0
+}
