@@ -1,0 +1,40 @@
+{
+  "jb51_rar": {
+    "error": "<HTTPError 404: 'Not Found'>"
+  },
+  "crsky_24506": {
+    "http": 200,
+    "len": 64478,
+    "hits": [
+      "<meta property=\"og:soft:url\" content=\"https://www.crsky.com/soft/24506.html\"/>",
+      "<link rel=\"alternate\" media=\"only screen and(max-width: 640px)\" href=\"https://m.crsky.com/soft/24506.html\" >",
+      "<link rel=\"miphtml\" href=\"https://m.crsky.com/mip/soft/24506.html\">",
+      "<link href=\"//staticfile.crsky.com/crsky/theme1/pcstyle/css/adown.css?ver=1.6\" type=\"text/css\" rel=\"stylesheet\" />",
+      "window.location = \"https://m.crsky.com/soft/24506.html\";",
+      "\"@id\": \"https://www.crsky.com/soft/24506.html\",",
+      "\"pcUrl\":\"https://www.crsky.com/soft/24506.html\",",
+      "\"wapUrl\":\"https://m.crsky.com/soft/24506.html\",",
+      "<div class=\"warp\"> <span class=\"fl topnav_left\"><a href=\"/\" target=\"_blank\">非凡首页</a>|<a href=\"/zixun/\" target=\"_blank\">软件资讯</a>|<a href=\"/new/0_1.html\" target=\"_blank\">最新更新</a>|<a href=\"/top/\" target=\"_blank\">下载排行</a>|<a href=\"/catalog_down.html\" target=\"_blan",
+      "<div class=\"logo fl\"><a href=\"/\"><img src=\"//staticfile.crsky.com/crsky/theme1/pcstyle/images/logo.png\" width=\"183\" height=\"67\" alt=\"\"></a><a class=\"pindao\" href=\"/catalog_down.html\">软件下载</a></div>",
+      "<div class=\"TopNav-MenuItem TopNav-MenuItemThree\"> <a class=\"menu-title \" href=\"/catalog_down.html\" >软件下载</a>",
+      "<a href=\"/soft/24506.html\" target=\"_blank\">千鱼QQ群搜索与批量加群专家</a>",
+      "<div class=\"Atitle\"><h3 class=\"fl\" id=\"rjjt\">软件截图</h3><a class=\"install fr\" href=\"http://count.crsky.com/Viewpic.aspx?id=24506\" target=\"_blank\"><i></i>查看安装过程</a></div>",
+      "<a href=\"http://count.crsky.com/Viewimg.aspx?id=24506\" target=\"_blank\"><img src=\"//pic.crsky.com/uploadfiles/2011-01-18/20110118164557972.jpg\"></a><a name=\"zhuanti\"></a>",
+      "<li><a href=\"javascript:void(0);\" onclick=\"openPackage(1162,'千鱼QQ群搜索与批量加群专家 v1.0', 'https://d1.crsky.com/201101/qqQunAdd-v1.0.zip')\"><i></i>电信高速下载</a></li>",
+      "<li><a href=\"javascript:void(0);\" onclick=\"openPackage(1162,'千鱼QQ群搜索与批量加群专家 v1.0', 'https://d1.crsky.com/201101/qqQunAdd-v1.0.zip')\"><i></i>电信高速下载</a></li>",
+      "<li><a href=\"javascript:void(0);\" onclick=\"openPackage(1162,'千鱼QQ群搜索与批量加群专家 v1.0', 'https://d1.crsky.com/201101/qqQunAdd-v1.0.zip')\"><i></i>电信高速下载</a></li>",
+      "<li><a href=\"javascript:void(0);\" onclick=\"openPackage(1162,'千鱼QQ群搜索与批量加群专家 v1.0', 'https://d1.crsky.com/201101/qqQunAdd-v1.0.zip')\"><i></i>电信高速下载</a></li>",
+      "<li><a href=\"javascript:void(0);\" onclick=\"openPackage(1162,'千鱼QQ群搜索与批量加群专家 v1.0', 'https://d1.crsky.com/201101/qqQunAdd-v1.0.zip')\"><i></i>电信下载</a></li>",
+      "<li><a href=\"javascript:void(0);\" onclick=\"openPackage(1162,'千鱼QQ群搜索与批量加群专家 v1.0', 'https://d1.crsky.com/201101/qqQunAdd-v1.0.zip')\"><i></i>电信下载</a></li>",
+      "<li><a href=\"javascript:void(0);\" onclick=\"openPackage(1162,'千鱼QQ群搜索与批量加群专家 v1.0', 'https://d1.crsky.com/201101/qqQunAdd-v1.0.zip')\"><i></i>电信下载</a></li>",
+      "<li><a href=\"javascript:void(0);\" onclick=\"openPackage(1162,'千鱼QQ群搜索与批量加群专家 v1.0', 'https://d1.crsky.com/201101/qqQunAdd-v1.0.zip')\"><i></i>电信下载</a></li>",
+      "<li><a href=\"javascript:void(0);\" onclick=\"openPackage(1162,'千鱼QQ群搜索与批量加群专家 v1.0', 'https://d1.crsky.com/201101/qqQunAdd-v1.0.zip')\"><i></i>电信下载</a></li>",
+      "<li><a href=\"javascript:void(0);\" onclick=\"openPackage(1162,'千鱼QQ群搜索与批量加群专家 v1.0', 'https://d1.crsky.com/201101/qqQunAdd-v1.0.zip')\"><i></i>电信下载</a></li>",
+      "padding-left:16px;\"><a href=\"/xml/rss_Down.xml\">RSS订阅</a></span> |",
+      "text    : \"https://m.crsky.com/soft/24506.html\""
+    ]
+  },
+  "duote_down": {
+    "error": "<HTTPError 403: 'Forbidden'>"
+  }
+}

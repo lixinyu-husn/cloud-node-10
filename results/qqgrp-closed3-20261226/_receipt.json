@@ -1,0 +1,28 @@
+{
+  "id": "qqgrp-closed3-20261226",
+  "status": "ok",
+  "started_at": "2026-12-26T02:46:55+00:00",
+  "finished_at": "2026-12-26T02:46:58+00:00",
+  "duration_sec": 2.92,
+  "runner": "github-actions",
+  "runner_os": "posix",
+  "payload": {
+    "type": "python",
+    "keys": [
+      "entry",
+      "files"
+    ]
+  },
+  "files": [
+    {
+      "path": "closed_probe3.json",
+      "bytes": 4231
+    },
+    {
+      "path": "closed_probe3.py",
+      "bytes": 2682
+    }
+  ],
+  "stdout_tail": "DONE -> /home/runner/work/cloud-node-10/cloud-node-10/results/qqgrp-closed3-20261226/closed_probe3.json\n",
+  "exit_code": 0
+}
