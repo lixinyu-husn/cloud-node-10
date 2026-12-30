@@ -1,0 +1,11 @@
+{
+ "jid": "v58-02",
+ "source": "/tmp/v58-02_CC_SHARD.jsonl.gz",
+ "lines_unique_key4": 900666,
+ "bytes": 7205328,
+ "cids": {
+  "CC-MAIN-2026-47": 900666
+ },
+ "sha256": "2366f43d9a50c78680836f9f23c967952d9324dc1ec45580b9593f757f6ad58c",
+ "sec": 5.4
+}
