@@ -1,0 +1,1 @@
+{"lane": 10, "domain": "sw_chocolatey", "category": "software", "url": "https://community.chocolatey.org/api/v2/Search()?$filter=IsLatestVersion&$top=100", "count": 0, "error": "HTTP Error 403: Forbidden", "items": []}
