@@ -1,0 +1,23 @@
+{
+  "id": "v52-11",
+  "status": "failed",
+  "started_at": "2026-12-30T03:30:37+00:00",
+  "finished_at": "2026-12-30T03:30:37+00:00",
+  "duration_sec": 0.06,
+  "runner": "github-actions",
+  "runner_os": "posix",
+  "payload": {
+    "type": "python",
+    "keys": [
+      "code"
+    ]
+  },
+  "files": [
+    {
+      "path": "job.py",
+      "bytes": 10961
+    }
+  ],
+  "stdout_tail": "\n[stderr]\nTraceback (most recent call last):\n  File \"/home/runner/work/cloud-node-10/cloud-node-10/results/v52-11/job.py\", line 199, in <module>\n    SPEC = {\"domain\": \"knowledge_wikimedia_pageviews\", \"category\": \"text\", \"base\": \"https://wikimedia.org/api/rest_v1/metrics/pageviews/top/en.wikipedia/all-access/2026/12/{d}\", \"kind\": \"json_path\", \"path\": \"items\", \"regex\": {\"id\": \"article\", \"title\": \"article\", \"summary\": \"views\", \"url\": \"article\"}, \"fields\": {}, \"queries\": [\"28\"], \"pages\": 1, \"cloud\": true, \"bot\": true, \"prefix\": \"\", \"opts\": {}, \"note\": \"\"}\n                                                                                                                                                                                                                                                                                                                                                                    ^^^^\nNameError: name 'true' is not defined. Did you mean: 'True'?\n",
+  "exit_code": 1
+}
