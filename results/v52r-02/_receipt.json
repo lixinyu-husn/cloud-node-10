@@ -1,0 +1,47 @@
+{
+  "id": "v52r-02",
+  "status": "ok",
+  "started_at": "2026-12-30T04:15:04+00:00",
+  "finished_at": "2026-12-30T04:15:06+00:00",
+  "duration_sec": 2.04,
+  "runner": "github-actions",
+  "runner_os": "posix",
+  "payload": {
+    "type": "python",
+    "keys": [
+      "code"
+    ]
+  },
+  "files": [
+    {
+      "path": "job.py",
+      "bytes": 14379
+    },
+    {
+      "path": "knowledge_wikipedia_zh.json",
+      "bytes": 77009
+    },
+    {
+      "path": "news_google_zh.json",
+      "bytes": 248802
+    },
+    {
+      "path": "scholar_figshare.json",
+      "bytes": 346
+    },
+    {
+      "path": "social_weibo_hot.json",
+      "bytes": 213
+    },
+    {
+      "path": "software_bfsu_mirror.json",
+      "bytes": 212
+    },
+    {
+      "path": "software_sourceforge.json",
+      "bytes": 312
+    }
+  ],
+  "stdout_tail": "DOMAIN knowledge_wikipedia_zh 149 \nDOMAIN news_google_zh 396 \nDOMAIN social_weibo_hot 0 HTTP Error 403: Forbidden\nDOMAIN scholar_figshare 0 HTTP Error 404: Not Found\nDOMAIN software_sourceforge 0 HTTP Error 403: Forbidden\nDOMAIN software_bfsu_mirror 0 HTTP Error 403: Forbidden\n",
+  "exit_code": 0
+}

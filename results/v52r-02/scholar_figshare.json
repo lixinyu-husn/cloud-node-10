@@ -1,0 +1,1 @@
+{"lane": 2, "domain": "scholar_figshare", "category": "text", "url": "https://api.figshare.com/v2/articles/search?q=climate%20change&page_size=100&page=1", "count": 0, "error": "HTTP Error 404: Not Found", "errors": ["HTTP Error 404: Not Found", "HTTP Error 404: Not Found", "HTTP Error 404: Not Found", "HTTP Error 404: Not Found"], "items": []}
