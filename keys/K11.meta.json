@@ -1,0 +1,21 @@
+{
+  "key_id": "K11",
+  "generation": 1,
+  "salt": "f17d65950b51091ef808a4017d98188a",
+  "owner_name": "bb",
+  "owner_uid": "3ca3da23-d8c2-4e42-a7d1-1001ca920641",
+  "base_fp": "8771f633ed1c",
+  "server_repo": "lixinyu-husn/cloud-node-10",
+  "envelope": "keys/K11-gen1.enc",
+  "cron": "10 */2 * * *",
+  "concurrency_group": "eternal-K11",
+  "triad_group": "T04",
+  "triad_role": "B",
+  "peers": [
+    "K10",
+    "K12",
+    "K49",
+    "K50"
+  ],
+  "credential_status": "pending_relogin"
+}
