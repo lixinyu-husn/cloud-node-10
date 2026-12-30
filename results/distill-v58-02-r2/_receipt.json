@@ -1,0 +1,23 @@
+{
+  "id": "distill-v58-02-r2",
+  "status": "failed",
+  "started_at": "2026-12-30T16:29:52+00:00",
+  "finished_at": "2026-12-30T16:29:52+00:00",
+  "duration_sec": 0.05,
+  "runner": "github-actions",
+  "runner_os": "posix",
+  "payload": {
+    "type": "python",
+    "keys": [
+      "code"
+    ]
+  },
+  "files": [
+    {
+      "path": "job.py",
+      "bytes": 1566
+    }
+  ],
+  "stdout_tail": "\n[stderr]\nTraceback (most recent call last):\n  File \"/home/runner/work/cloud-node-10/cloud-node-10/results/distill-v58-02-r2/job.py\", line 9, in <module>\n    assert rows, \"NO_SHARD \" + JID\n           ^^^^\nAssertionError: NO_SHARD v58-02\n",
+  "exit_code": 1
+}
