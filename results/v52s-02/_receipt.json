@@ -1,0 +1,43 @@
+{
+  "id": "v52s-02",
+  "status": "ok",
+  "started_at": "2026-12-30T04:21:19+00:00",
+  "finished_at": "2026-12-30T04:23:01+00:00",
+  "duration_sec": 101.8,
+  "runner": "github-actions",
+  "runner_os": "posix",
+  "payload": {
+    "type": "python",
+    "keys": [
+      "code"
+    ]
+  },
+  "files": [
+    {
+      "path": "job.py",
+      "bytes": 14082
+    },
+    {
+      "path": "knowledge_wikibooks.json",
+      "bytes": 62284
+    },
+    {
+      "path": "scholar_openlibrary.json",
+      "bytes": 72468
+    },
+    {
+      "path": "social_reddit_rss.json",
+      "bytes": 227
+    },
+    {
+      "path": "software_freebsd.json",
+      "bytes": 259
+    },
+    {
+      "path": "software_gitee.json",
+      "bytes": 254
+    }
+  ],
+  "stdout_tail": "DOMAIN knowledge_wikibooks 193 \nDOMAIN social_reddit_rss 0 HTTP Error 404: Not Found\nDOMAIN scholar_openlibrary 398 \nDOMAIN software_gitee 0 empty_extract\nDOMAIN software_freebsd 0 HTTP Error 403: Forbidden\n",
+  "exit_code": 0
+}
