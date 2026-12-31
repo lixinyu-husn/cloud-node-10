@@ -1,9 +1,9 @@
 {
   "id": "m2-002",
   "status": "ok",
-  "started_at": "2026-12-30T12:52:08+00:00",
-  "finished_at": "2026-12-30T12:52:27+00:00",
-  "duration_sec": 18.75,
+  "started_at": "2026-12-31T05:20:04+00:00",
+  "finished_at": "2026-12-31T05:20:21+00:00",
+  "duration_sec": 16.62,
   "runner": "github-actions",
   "runner_os": "posix",
   "payload": {
